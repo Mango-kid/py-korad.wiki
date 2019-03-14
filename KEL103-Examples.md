@@ -1,3 +1,4 @@
+### Battery Discharge Curve
 The first example available for the KEL103 is a battery capacity testing system. This will load a battery at some fixed discharge rate until the battery has reached a cut off voltage. The parameters of the test can be set at the beginning of the file.  
 
 ```python
