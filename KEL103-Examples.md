@@ -7,3 +7,5 @@ cutOffVoltage = 2.0
 dischargeRate = 5.0
 ``` 
 Once the test is finished you will have a nice graph showing you the batteries discharge curve. 
+
+![](https://github.com/Mango-kid/py-korad/raw/master/examples/test_1552594291.9677322.png)
